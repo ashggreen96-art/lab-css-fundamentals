@@ -1,0 +1,39 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: lightpink;
+    margin: 1;
+    padding: 15px;
+}
+
+form{
+    background-color: lightskyblue;
+    border: 2px;
+    padding: 30px;
+    border-radius: 50px;
+    width: 200px;
+    font-weight: 500;
+    line-height: 1;
+    text-align: left;
+}
+
+input[type="Submit"]{
+    background-color: blanchedalmond;
+    color: black;
+    border-radius: 10px;
+    font-weight: 400;
+    font-size: larger;
+    margin: 10;
+    cursor: -webkit-grab;
+}
+
+h2{
+    text-align: center;
+    color: crimson;
+
+}
+
+form label{
+    display: block;
+    margin-bottom: 8px;
+    color: darkgoldenrod;
+}
